@@ -6,6 +6,6 @@ describe('App', () => {
   it('renders the template heading', () => {
     render(<App />)
 
-    expect(screen.getByRole('heading', { name: 'template-react-vite' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'gastometro' })).toBeInTheDocument()
   })
 })

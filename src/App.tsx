@@ -1,6 +1,6 @@
 import { useRegisterSW } from 'virtual:pwa-register/react'
 
-const REPO_URL = 'https://github.com/Freddymhs/template-react-vite'
+const REPO_URL = 'https://github.com/Freddymhs/gastometro'
 
 function App() {
   const { offlineReady, needRefresh, updateServiceWorker } = useRegisterSW()
@@ -12,10 +12,10 @@ function App() {
 
   return (
     <main className="flex min-h-svh flex-col items-center justify-center gap-6 bg-slate-950 px-6 text-center text-slate-100">
-      <h1 className="text-4xl font-semibold tracking-tight">template-react-vite</h1>
+      <h1 className="text-4xl font-semibold tracking-tight">gastometro</h1>
       <p className="max-w-md text-slate-400">
-        Base PWA local-first: Vite + React 19 + TypeScript strict + Tailwind CSS v4. Cloná este repo
-        para arrancar un proyecto nuevo desde una fundacion gold-standard.
+        Medidor de consumo de recursos con prediccion de uso futuro. Anota un objeto, su presupuesto
+        y cada gasto — mira cuanto queda y cuanto vas a gastar. PWA local-first, offline.
       </p>
 
       <section

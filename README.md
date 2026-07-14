@@ -1,13 +1,17 @@
-# template-react-vite
+# gastometro
 
-[![CI](https://github.com/Freddymhs/template-react-vite/actions/workflows/ci.yml/badge.svg)](https://github.com/Freddymhs/template-react-vite/actions/workflows/ci.yml)
+[![CI](https://github.com/Freddymhs/gastometro/actions/workflows/ci.yml/badge.svg)](https://github.com/Freddymhs/gastometro/actions/workflows/ci.yml)
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-latest-646CFF?logo=vite&logoColor=white)](https://vite.dev)
 
-Template starter para proyectos **PWA local-first** con Vite + React 19 + TypeScript estricto.
-Base genérica y lean: trae el tooling gold-standard listo (testing, lint, hooks, CI) y nada de
-librerías de dominio — esas se agregan por proyecto (ver seccion de abajo).
+**Medidor de consumo de recursos con prediccion de uso futuro.** Anota un objeto (ej. un balon de
+gas), su presupuesto y una unidad (tiempo o "veces"), y registra cada gasto con una etiqueta. Te dice
+cuanto queda, en que se va y cuanto vas a gastar a futuro. PWA local-first (IndexedDB, offline).
+
+Derivado del template [template-react-vite](https://github.com/Freddymhs/template-react-vite)
+(Vite + React 19 + TypeScript estricto + tooling gold-standard). Concepto completo en
+`DEVELOPMENT/concept-consumo-tracker.md`.
 
 ## Stack
 
@@ -33,7 +37,7 @@ todavia no soporta v4, bajar a v3 estable es la alternativa documentada.
 ## Como usar
 
 ```bash
-git clone https://github.com/Freddymhs/template-react-vite.git mi-proyecto
+git clone https://github.com/Freddymhs/gastometro.git mi-proyecto
 cd mi-proyecto
 rm -rf .git && git init   # arrancar historia propia
 npm install

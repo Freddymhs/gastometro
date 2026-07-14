@@ -16,9 +16,10 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg'],
       manifest: {
-        name: 'Template React Vite',
-        short_name: 'ReactVite',
-        description: 'Template PWA local-first: Vite + React 19 + TypeScript',
+        name: 'Gastometro',
+        short_name: 'Gastometro',
+        description:
+          'Medidor de consumo de recursos con prediccion de uso futuro. PWA local-first.',
         theme_color: PWA_THEME_COLOR,
         background_color: PWA_BACKGROUND_COLOR,
         display: 'standalone',
