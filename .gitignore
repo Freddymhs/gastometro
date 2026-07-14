@@ -1,3 +1,8 @@
+# Herramientas AI/desarrollo
+.claude/settings.local.json
+.serena/
+.codegraph/
+
 # Logs
 logs
 *.log
