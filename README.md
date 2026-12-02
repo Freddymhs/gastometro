@@ -11,7 +11,7 @@ cuanto queda, en que se va y cuanto vas a gastar a futuro. PWA local-first (Inde
 
 Derivado del template [template-react-vite](https://github.com/Freddymhs/template-react-vite)
 (Vite + React 19 + TypeScript estricto + tooling gold-standard). Concepto completo en
-`DEVELOPMENT/concept-consumo-tracker.md`.
+`docs/_CONCEPTO.md`. Backlog en `docs/backlog/`.
 
 ## Stack
 
@@ -61,20 +61,18 @@ npm run dev
 | `npm run test:e2e`     | Playwright — requiere `npx playwright install --with-deps chromium` la primera vez |
 | `npm run prepare`      | Instala los hooks de Husky (se corre solo en `npm install`)                        |
 
-## Que agregar por proyecto
+## Librerias decididas, pendientes de instalar
 
-Este template es intencionalmente lean. Las siguientes librerias **no** vienen instaladas — se
-agregan segun lo que el proyecto concreto necesite:
+El stack completo ya esta decidido en `docs/_CONCEPTO.md` — estas librerias no vienen instaladas
+todavia porque `docs/backlog/FASE_0_BASE.md` es quien las instala (no se adelantan preventivamente
+a la fase que las necesita):
 
-- **Dexie** — si el proyecto necesita persistencia local con IndexedDB (offline-first real, no solo cache de assets).
-- **Zustand** — si el estado global crece mas alla de lo que Context/props resuelve limpio.
-- **Recharts** — si el proyecto muestra graficos/dashboards.
-- **react-hook-form** — si hay formularios con validacion compleja.
-- **Zod** — si necesitas validar schemas en runtime (forms, respuestas de API, `localStorage`).
-- **date-fns** — si hay manejo de fechas mas alla de lo nativo (`Intl.DateTimeFormat`, `Date`).
-
-No se agregan preventivamente: cada dependencia nueva es superficie de mantenimiento que este
-template no asume por vos.
+- **Dexie** — persistencia local con IndexedDB (offline-first real).
+- **Zustand** — estado de UI (los datos de dominio son reactivos desde Dexie, no se duplican).
+- **Recharts** — grafico historico + proyeccion.
+- **react-hook-form** — formularios (crear Resource, registrar ConsumptionEvent).
+- **Zod** — validacion de schemas en runtime, misma fuente que los tipos TS de dominio.
+- **date-fns** — diffs de fechas para `rate`/`runsOutIn`/`futureUsage`.
 
 ## Estructura
 

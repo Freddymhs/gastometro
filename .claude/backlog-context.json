@@ -1,0 +1,16 @@
+{
+  "framework": "React puro + Vite + TypeScript strict",
+  "routing": "React Router (minimal, casi single-view F1)",
+  "state": "Zustand (solo UI) + Dexie liveQuery (datos reactivos)",
+  "architecture": "Simple/feature-based, SPA local-first, sin capas backend",
+  "design_patterns": ["Custom Hooks", "Repository (wrapper Dexie para Resource/ConsumptionEvent)"],
+  "security": "Zod (validacion input/forms), XSS mitigado por React, sin CSP/CORS (no hay API propia)",
+  "secrets": "N/A - sin backend, sin .env sensible",
+  "resilience": "Graceful degradation (PWA offline app-shell) + navigator.storage.persist()",
+  "testing": "Unit (Vitest) + Component (RTL) + E2E (Playwright)",
+  "deployment": "Netlify",
+  "database": "Ninguna remota - IndexedDB local via Dexie",
+  "observability": "Ninguna (v1 single-user local)",
+  "external_services": "Ninguno",
+  "special_features": ["Offline-first (Dexie/IndexedDB)", "PWA instalable (vite-plugin-pwa)"]
+}

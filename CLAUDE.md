@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Gastometro — medidor de consumo de recursos con predicción de uso futuro (PWA local-first,
 IndexedDB, offline). Derivado de `template-react-vite`. Concepto completo en
-`DEVELOPMENT/concept-consumo-tracker.md`.
+`docs/_CONCEPTO.md`. Backlog en `docs/backlog/` (ver `docs/backlog/README.md`).
 
 ## Commands
 
@@ -39,10 +39,10 @@ Node fijado en `.nvmrc` (22 LTS) — `nvm use` lo toma automaticamente.
 - **`src/lib/`** es donde vive la lógica de dominio del proyecto — vacío por diseño en el template,
   se puebla a medida que se implementa el concepto (tracking de consumo, predicción, etiquetas de
   gasto).
-- Librerías deliberadamente NO instaladas hasta que el proyecto concreto las necesite: Dexie
-  (persistencia IndexedDB real), Zustand (estado global), Recharts (gráficos), react-hook-form
-  (formularios), Zod (validación de schemas runtime), date-fns (manejo de fechas). No agregar
-  preventivamente.
+- Librerías decididas en `docs/_CONCEPTO.md` pero aún no instaladas — las instala
+  `docs/backlog/FASE_0_BASE.md`: Dexie (persistencia IndexedDB real), Zustand (estado de UI),
+  Recharts (gráficos), react-hook-form (formularios), Zod (validación de schemas runtime),
+  date-fns (manejo de fechas).
 
 ## Testing
 
